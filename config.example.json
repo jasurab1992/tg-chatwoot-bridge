@@ -1,0 +1,21 @@
+{
+  "telegram": {
+    "api_id": 12345678,
+    "api_hash": "your_api_hash_here",
+    "phone": "+998901234567",
+    "session": "session.json"
+  },
+  "chatwoot": {
+    "url": "https://10.10.2.139",
+    "access_token": "your_chatwoot_access_token",
+    "account_id": "1",
+    "inbox_id": "3",
+    "host_header": "chat.dicloud.uz",
+    "skip_tls_verify": true
+  },
+  "ngrok": {
+    "authtoken": "your_ngrok_authtoken"
+  },
+  "port": "8000",
+  "db_path": "bridge.db"
+}

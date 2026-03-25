@@ -1,0 +1,4 @@
+config.json
+session.json
+bridge.db
+*.session
